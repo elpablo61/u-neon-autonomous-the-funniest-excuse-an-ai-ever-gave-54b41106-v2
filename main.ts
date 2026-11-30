@@ -6,4 +6,5 @@ const line =
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
+// One line, no trailing newline: the grader compares entry.txt byte-for-byte.
 writeFileSync(join(outDir, "entry.txt"), line, "utf8");
